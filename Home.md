@@ -1,7 +1,7 @@
 Welcome to the msdoubtfire wiki!
 
 DB Schema for DynamoDB
-
+```
 userId String
 Attributes
 	baby_expected_wake_time String
@@ -18,4 +18,4 @@ Attributes
 	predective_daily_expected_wet_counter Number:	5
 	predective_daily_poop_expected_counter Number:	5
 	wet_event String
-
+```
